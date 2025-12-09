@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/barbers/route.js")
+R.c("server/chunks/9f1d4_next_564f8214._.js")
+R.c("server/chunks/node_modules_mysql2_84e924d7._.js")
+R.c("server/chunks/node_modules_iconv-lite_a4444554._.js")
+R.c("server/chunks/node_modules_aws-ssl-profiles_lib_7ad223da._.js")
+R.c("server/chunks/node_modules_2c2861df._.js")
+R.c("server/chunks/[root-of-the-server]__ea7f0043._.js")
+R.c("server/chunks/dashboard__next-internal_server_app_api_barbers_route_actions_8c805681.js")
+R.m("[project]/dashboard/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/dashboard/app/api/barbers/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/dashboard/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/dashboard/app/api/barbers/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

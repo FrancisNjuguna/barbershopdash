@@ -1,0 +1,17 @@
+(globalThis.TURBOPACK_CHUNK_LISTS || (globalThis.TURBOPACK_CHUNK_LISTS = [])).push({
+    script: typeof document === "object" ? document.currentScript : undefined,
+    chunks: [
+  "static/chunks/dashboard_3a861b43._.js",
+  "static/chunks/9f1d4_next_ff74b1ef._.js",
+  "static/chunks/9f1d4_recharts_es6_util_f0bb7b91._.js",
+  "static/chunks/9f1d4_recharts_es6_state_b52ba232._.js",
+  "static/chunks/9f1d4_recharts_es6_component_3730e22d._.js",
+  "static/chunks/9f1d4_recharts_es6_cartesian_98fe5e52._.js",
+  "static/chunks/9f1d4_recharts_es6_8fca284f._.js",
+  "static/chunks/9f1d4_@radix-ui_6eb1de72._.js",
+  "static/chunks/9f1d4_@floating-ui_18212142._.js",
+  "static/chunks/9f1d4_@reduxjs_toolkit_f82be0ac._.js",
+  "static/chunks/9f1d4_6dee7a62._.js"
+],
+    source: "dynamic"
+});
